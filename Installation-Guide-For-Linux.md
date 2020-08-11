@@ -108,7 +108,7 @@ We'll now walk you through the different sections in the config and what they do
 ####Bot section
 Property | Explanation | Notes
 -------- | ----------- | -----
-isbot | If an OAuth bot account should be used. | Recommended to be true due to [Discord bot rules](https://discordapp.com/developers/docs/topics/oauth2#bot-vs-user-accounts).
+isbot | If an OAuth bot account should be used. | Recommended to be true due to [Discord bot rules](https://discord.com/developers/docs/topics/oauth2#bot-vs-user-accounts).
 token | OAuth token for the bot. | Refer to the "Making the config" section.
 email | Email for normal user account that the bot will use. | **DO NOT** input your personal login details here.
 password | Password for the account mentioned above. | As above.
@@ -133,14 +133,14 @@ cse | Deprecated and not required, don't bother with this. | This will be remove
 ###Making the config
 - OAuth app
 	1. We'll start off by creating an OAuth application in Discord's developer interface so that the bot can login.
-		- Go to https://discordapp.com/developers/applications/me and create a new application.
+		- Go to https://discord.com/developers/applications/me and create a new application.
 		- Name it whatever you prefer and give it a fancy picture. Fill in a description if you want to, then click "Create application".
 		- Now you'll have a more full-fledged app page. Click "Add Bot User" and confirm to make it a bot.
 		- Here you'll get a Client ID and a token. Reveal the token (**Not the secret**) and replace "Bot token" with that in the config.
 	2. If you completed the step above and want to comply with Discord rules, skip the email/password section and leave them be.
 	3. Next we'll make an OAuth URL for the bot so it can be added to the server.
 		- Just put this placeholder URL somewhere for now, *don't open it as it will not work*.
-		`https://discordapp.com/oauth2/authorize?&client_id=CLIENTID&scope=bot&permissions=536345655`
+		`https://discord.com/oauth2/authorize?&client_id=CLIENTID&scope=bot&permissions=536345655`
 		- Go back to the app page, and copy the Client ID.
 		- Replace the `CLIENTID` placeholder in the URL above with the ID you just copied. You can open the URL to test that you did it right.
 		- If the URL works as intended, copy it and replace "URL" in the config with the one you copied.
@@ -236,5 +236,5 @@ Keep in mind, if you have further questions or need help, we're around over at o
 
 On the behalf of the WildBeast team, *we hope you enjoy your bot!*
 <p align="left">
-  <a href="https://discord.gg/0cFoiR5QVh5LZlQO"><img src="https://discordapp.com/api/guilds/110462143152803840/widget.png?style=banner2" alt="Discord server"></a>
+  <a href="https://discord.gg/0cFoiR5QVh5LZlQO"><img src="https://discord.com/api/guilds/110462143152803840/widget.png?style=banner2" alt="Discord server"></a>
 </p>
